@@ -1,0 +1,6 @@
+Owner: riman-org
+Repository name: riman-chile-incellderm-radiansome-100-microfluidizer-ampoule-study
+Description (339/350 chars): RIMAN Skincare & INCELLDERM RADIANSOME 100 Microfluidizer Ampoule (Chile): Clinical & Market Evaluation of INCELLDERM Radiansome 100 Microfluidizer Ampoule in Chilean Microclimates... 6-language paper, n=200 dataset & INCI index: https://www.riman.win/www/en/reports/detail/chile-incellderm-radiansome-100-microfluidizer-ampoule-study.html
+Website (About URL): https://www.riman.win/www/en/reports/detail/chile-incellderm-radiansome-100-microfluidizer-ampoule-study.html
+GitHub Repo URL: https://github.com/riman-org/riman-chile-incellderm-radiansome-100-microfluidizer-ampoule-study
+GitHub Pages URL: https://riman-org.github.io/riman-chile-incellderm-radiansome-100-microfluidizer-ampoule-study/
