@@ -862,5 +862,9 @@
       ],
       "conclusion": "Cette étude confirme que l'Ampoule Microfluidizer Radiansome 100 d'INCELLDERM possède un mérite technique fort, particulièrement en matière d'hydratation (Squalane) et de cinétique d'absorption, ce qui correspond bien aux besoins des consommateurs chiliens cherchant des alternatives au Rétinol. Cependant, la pénétration du marché est entravée par une sensibilité significative au prix et un déficit de confiance dans la marque concernant les revendications de brevets parmi les consommateurs généraux. La différence marquée entre le soutien élevé B2B et le scepticisme modéré des consommateurs finaux indique que le produit est actuellement positionné comme une solution de grade professionnel plutôt que comme un aliment de base du marché de masse. Pour inverser le NPS négatif et capitaliser sur la préférence de 99,5 % pour les références basées sur les peptides plutôt que le Rétinol, RIMAN doit investir dans la transparence réglementaire localisée et les campagnes de validation clinique. En comblant le fossé informationnel et en abordant l'accessibilité par le biais de stratégies de regroupement, la marque peut convertir efficacement sa supériorité technique en une large advocacy consommateur dans le paysage dermatologique latino-américain."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
